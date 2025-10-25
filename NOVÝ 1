@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- HLAVNÍ STRÁNKA -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ZDRAVOTNÍ PROBLÉMY -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/zdravotni-problemy/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- DALŠÍ PRODUKTY -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/dalsi-produkty/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ZAJÍMAVÉ ČLÁNKY -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/zajimave-clanky/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ZDRAVÁ A ČISTÁ VODA -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/zdrava-a-cista-voda/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- KONTAKT -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/kontakt/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- PRODUKTY STARLIFE -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/produkty/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- PŘÍKLADY PRODUKTŮ -->
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/vitamin-c-1000-star/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://doplnkemkezdravi20.webnode.cz/cartilage-star/</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
